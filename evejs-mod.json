@@ -14,25 +14,25 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.8.0/evejs-missile-retarget-1.8.0.zip"
+      "url": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget/releases/download/v1.9.0/evejs-missile-retarget-1.9.0.zip"
     }
   ],
   "evejsVersions": [
-    "261130.2",
-    "261126.2"
+    "261223.2",
+    "261130.2"
   ],
   "featured": false,
   "highlights": [],
   "history": [],
   "id": "evejs-missile-retarget",
-  "publishedAt": "2026-12-01",
+  "publishedAt": "2026-12-25",
   "readme": [
     "导弹还在飞，目标先死了？让它改追你当前锁定的目标。"
   ],
   "repo": "https://github.com/xxxuan42/evejs-mod-evejs-missile-retarget",
   "requiresRestart": true,
-  "sha256": "de8263318d4d5c1c77ce6adfdf1d0e12c5e83cb907ecc47226e309993dacf854",
-  "sizeBytes": 52326,
+  "sha256": "aae78c8a8b1706f666506225eabd76cf87b162ddd99f2d8707fd2bb566ed02f6",
+  "sizeBytes": 52741,
   "tags": [
     "导弹",
     "转火",
@@ -40,5 +40,5 @@
     "战斗",
     "自动"
   ],
-  "version": "1.8.0"
+  "version": "1.9.0"
 }
